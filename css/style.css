@@ -47,12 +47,24 @@ body {
 /* ---------- Landing page cards ---------- */
 
 /* Banner */
-.card-img-banner { height: 350px; width: 100%; object-fit: cover; }
-.overlay-dark    { background: rgba(0, 0, 0, 0.6); }
+.card-img-banner {
+  height: 350px;
+  width: 100%;
+  object-fit: cover;
+}
+.overlay-dark {
+  background: rgba(0, 0, 0, 0.6);
+}
 
 /* Three tiles: same image height, same card height */
-.card-img-tile { height: 250px; width: 100%; object-fit: cover; }
-.row > [class*="col-"] > a > .card { height: 100%; }
+.card-img-tile {
+  height: 250px;
+  width: 100%;
+  object-fit: cover;
+}
+.row > [class*="col-"] > a > .card {
+  height: 100%;
+}
 
 /* Text band: tint only where the text sits */
 .overlay-light {
@@ -70,8 +82,12 @@ body {
 }
 
 /* Hover lift */
-.card { transition: transform 0.2s; }
-.card:hover { transform: translateY(-5px); }
+.card {
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
 
 /* Preserve the existing light background. */
 html[data-bs-theme="light"] {
@@ -110,4 +126,10 @@ html[data-bs-theme="dark"] {
   transform: translateY(0);
   outline: 3px solid var(--bs-body-color);
   outline-offset: 3px;
+}
+
+/* The footer is fixed to the bottom of the window (fixed-bottom), so leave
+   room for it. Otherwise it covers the last lines of long pages. */
+body {
+  padding-bottom: 4rem;
 }
